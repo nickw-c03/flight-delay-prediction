@@ -4,7 +4,7 @@
 
 Can we predict whether a U.S. domestic flight will arrive **15+ minutes late** using only information known *before* departure? We built a PySpark pipeline on **13.8 million flights** (Jan 2024 – Dec 2025) from the U.S. Bureau of Transportation Statistics, trained three classifiers, and compared them against simple historical baselines.
 
-📓 **Full notebook:** [`flight_delay_prediction.ipynb`](flight_delay_prediction.ipynb)
+**Full notebook:** [`flight_delay_prediction.ipynb`](flight_delay_prediction.ipynb)
 
 ---
 
